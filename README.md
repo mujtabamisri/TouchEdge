@@ -1,5 +1,7 @@
 # TouchEdge
 
+![Animated demo: sliding along the touchpad's edges changes volume, brightness, tracks and video position, and holding a corner takes a screenshot](docs/demo.gif)
+
 A small Windows tray app that turns the edges and corners of your touchpad into controls.
 
 It starts with this setup, and you can change all of it:
