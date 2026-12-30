@@ -1,6 +1,8 @@
 # TouchEdge
 
-![Animated demo: sliding along the touchpad's edges changes volume, brightness, tracks and video position, holding a corner takes a screenshot, and the settings window sets a corner to open a website](docs/demo.gif)
+![Animated demo: a hand slides along a laptop touchpad's edges to change volume and brightness, skip a Spotify song and skip through a YouTube video, holds a corner to take a screenshot, then sets a corner to open a website](docs/demo.gif)
+
+*Animated demo. The touchpad doesn't light up, and corners are off until you set them. Not affiliated with Spotify or YouTube.*
 
 A small Windows tray app that turns the edges and corners of your touchpad into controls.
 
